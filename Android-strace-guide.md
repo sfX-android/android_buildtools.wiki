@@ -1,10 +1,22 @@
 # The ultimate strace guide
 
+* [download +installation]()
 * [trace a process](Android-strace-guide#tracing-a-process)
 * [trace a service](Android-strace-guide#tracing-a-service)
 * [strace parameters](https://github.com/sfX-android/android_buildtools/wiki/Android-strace-guide#strace-args-explained)
 
-# tracing a process 
+# download + installation
+
+The following is a precompiled strace binary made for arm64 devices: [strace.bin](https://github.com/sfX-android/android_buildtools/blob/main/strace.bin) . This is not a special strace binary and meant as a fallback only if you don't have any included in your OS etc.
+
+Installation:
+
+1. `adb root`
+2. `adb remount`
+3. `adb push strace.bin /system/bin/strace`
+4. `adb shell chmod +x /system/bin/strace`
+
+# tracing a process
 
 ### the following is assumed for all commands before:
 ~~~
