@@ -1,11 +1,8 @@
 # The ultimate strace guide
 
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
+* [trace a process](Android-strace-guide#tracing-a-process)
+* [trace a service](Android-strace-guide#tracing-a-service)
+* [strace parameters](https://github.com/sfX-android/android_buildtools/wiki/Android-strace-guide#strace-args-explained)
 
 # tracing a process 
 
