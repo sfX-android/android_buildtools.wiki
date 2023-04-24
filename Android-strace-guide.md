@@ -1,13 +1,13 @@
 # The ultimate strace guide
 
-* [download +installation]()
+* [download +installation](Android-strace-guide#download--installation)
 * [trace a process](Android-strace-guide#tracing-a-process)
 * [trace a service](Android-strace-guide#tracing-a-service)
 * [strace parameters](https://github.com/sfX-android/android_buildtools/wiki/Android-strace-guide#strace-args-explained)
 
 # download + installation
 
-The following is a precompiled strace binary made for arm64 devices: [strace.bin](https://github.com/sfX-android/android_buildtools/blob/main/strace.bin) . This is not a special strace binary and meant as a fallback only if you don't have any included in your OS etc.
+The following is a precompiled strace binary made for arm64 devices without any lib dependencies: [strace.bin](https://github.com/sfX-android/android_buildtools/blob/main/strace.bin) . This is not a special strace binary and meant as a fallback only if you don't have any included in your OS etc.
 
 Installation:
 
