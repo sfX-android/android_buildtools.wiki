@@ -90,6 +90,13 @@ or if you want to save the output to a file:
 
 The service will continue as usual but completely strace'd.
 
+4. revert the sigstop -> either just reboot or set:
+
+```
+setprop ctl.sigstop_off <service-name>
+start <service-name>
+```
+
 # strace args explained
 
 ~~~
