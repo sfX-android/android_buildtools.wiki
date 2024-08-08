@@ -56,15 +56,15 @@ again here with a filter:
 
 `<FILL-IN-COMMAND>` is what you see in "ps" output:
 
-`strace -y -ff -a 120 -s 600 -tt -p $(ps -A -o pid,command | grep '<FILL-IN-COMMAND>' | egrep -o '[0-9]+')`
+`strace -y -ff -a 120 -s 600 -tt -p $(ps -A -o pid,command | grep '<FILL-IN-COMMAND>' | grep -E -o '[0-9]+')`
 
 or without adb shell before (beware of the quotes! the following cmd expects running on linux):
 
-`adb shell "strace -y -ff -a 120 -s 600 -tt -p \$(ps -A -o pid,command | grep '<FILL-IN-COMMAND>' | egrep -o '[0-9]+')" 2>&1 | egrep -v "ppoll|nanosl|dbfifo"`
+`adb shell "strace -y -ff -a 120 -s 600 -tt -p \$(ps -A -o pid,command | grep '<FILL-IN-COMMAND>' | grep -E -o '[0-9]+')" 2>&1 | grep -E -v "ppoll|nanosl|dbfifo"`
 
 #### PIPE grep (| grep) for all files accessed
 
-`strace ... 2>&1 | grep -v pmsg | egrep "faccessat|fstatat64|openat|denied|fail"`
+`strace ... 2>&1 | grep -v pmsg | grep -E "faccessat|fstatat64|openat|denied|fail"`
 
 # tracing a service
 
