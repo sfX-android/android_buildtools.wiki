@@ -78,6 +78,9 @@ start <service-name>
 2. find sigstopped init and attach strace to it
 ~~~
 ps -A |grep stop (find the sigstopped init PID : "do_signal_stop")
+or if that does not show anything try:
+ps -ATw -o PID,CMD,ARGS,COMMAND | grep <service>  
+
 strace -tt -y -a 120 -s 600 -ff -p <PID>
 ~~~
 or if you want to save the output to a file:
