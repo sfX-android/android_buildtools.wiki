@@ -16,7 +16,7 @@ Installation:
 3. `adb push strace.bin /system/bin/strace`
 4. `adb shell chmod +x /system/bin/strace`
 
-# tracing a process
+# tracing a process/binary
 
 ### the following is assumed for all commands before:
 ~~~
