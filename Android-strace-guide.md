@@ -64,7 +64,7 @@ or without adb shell before (beware of the quotes! the following cmd expects run
 
 #### PIPE grep (| grep) for all files accessed
 
-`strace ... 2>&1 | grep -v pmsg | grep -E "faccessat|fstatat64|openat|denied|fail"`
+`strace ... 2>&1 | grep -vE "ppoll|unfinished|resume|clock_gettime|_IOC_READ" | grep -E "faccessat|fstatat64|openat|denied|fail|unlink"`
 
 # tracing a service
 
